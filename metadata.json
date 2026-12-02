@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ 3 มิติ โรงเรียนวัดบ่อ (นันทวิทยา) นครปากเกร็ด ๑",
+  "description": "เว็บแอปพลิเคชันแผนที่โรงเรียน 3 มิติแบบโต้ตอบได้ สไตล์ Low-Poly สีสันสดใส พร้อมระบบกลางวัน/กลางคืนและมุมมอง 360 องศา",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
