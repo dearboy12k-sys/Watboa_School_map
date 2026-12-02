@@ -694,7 +694,7 @@ export function buildSchoolScene(maxAnisotropy: number, isSoftwareGl: boolean): 
     cz: -35,
     width: 44,
     depth: 10.2,
-    floors: 3,
+    floors: 4,
     wallColor: 0xd8b4fe, // purple-lavender
     trimColor: 0x7c3aed,
     roofColor: 0x6366f1, // indigo-violet
